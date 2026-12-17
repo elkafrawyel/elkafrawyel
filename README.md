@@ -1,6 +1,6 @@
 <!-- Header wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,50:0175C2,100:13B9FD&height=220&section=header&text=Mahmoud%20ElKafrawy&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Developer%20%C2%B7%20Flutter%20%26%20Android&descAlignY=58&descSize=20&animation=fadeIn" alt="Mahmoud ElKafrawy" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,50:0175C2,100:13B9FD&height=220&section=header&text=Mahmoud%20ElKafrawy&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Developer%20%C2%B7%20Flutter%20%C2%B7%20Android&descAlignY=58&descSize=20&animation=fadeIn" alt="Mahmoud ElKafrawy" width="100%">
 </p>
 
 <!-- Typing intro -->
